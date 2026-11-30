@@ -11,6 +11,8 @@ Hi, I’m Jens (/jɛns/), and you may know me from [meiert.com](https://meiert.c
 <!-- blog start -->
 ## From [My Blog](https://meiert.com/)
 
+- [Could We Vote on Goals?](https://meiert.com/blog/goals/) · 2026-11-28
+- [AI, a Comment](https://meiert.com/blog/ai-comment/) · 2026-11-25
 - [Generate Sparklines With Sparkle MacSparkline](https://meiert.com/blog/sparklines-with-sparkle-macsparkline/) · 2026-11-22
 - [Why I Don’t Like (and Don’t Recommend) Website Checklists](https://meiert.com/blog/i-dont-like-website-checklists/) · 2026-11-17
 - [Two Underappreciated Observations About Our Exposure to Other Humans](https://meiert.com/blog/two-people/) · 2026-11-14
@@ -19,8 +21,6 @@ Hi, I’m Jens (/jɛns/), and you may know me from [meiert.com](https://meiert.c
 - [How to Switch From HTML Minifier Next 9 to HTML Minifier 5](https://meiert.com/blog/html-minifier-next-to-html-minifier/) · 2026-11-02
 - [How to Upgrade From HTML Minifier 4 to 5](https://meiert.com/blog/html-minifier-4-5/) · 2026-11-02
 - [Whether AI Will Be Catastrophic for Software Development Depends on Maintenance—and a Decision](https://meiert.com/blog/catastrophic-ai/) · 2026-10-28
-- [Automatic Internal Linking in WordPress, a Plugin: ntrnllnk](https://meiert.com/blog/ntrnllnk-wordpress-linking/) · 2026-10-26
-- [How to Set Up Web Page Minification With Jekyll](https://meiert.com/blog/web-page-minification-with-jekyll/) · 2026-10-20
 <!-- blog end -->
 
 <a href="https://doteki.org"><img src="https://img.shields.io/badge/powered_by-d%C5%8Dteki-0?style=flat-square&labelColor=202b2d&color=5E936C" align="right" alt="Powered by dōteki"></a>
