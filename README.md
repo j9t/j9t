@@ -11,6 +11,8 @@ Hi, I’m Jens (/jɛns/), and you may know me from [meiert.com](https://meiert.c
 <!-- blog start -->
 ## From [My Blog](https://meiert.com/)
 
+- [Website Optimization Measures, Part XL](https://meiert.com/blog/optimization-measures-40/) · 2026-12-02
+- [Limited Maintenance in December, in Support of Open-Source Maintainers](https://meiert.com/blog/december/) · 2026-11-30
 - [Could We Vote on Goals?](https://meiert.com/blog/goals/) · 2026-11-28
 - [AI, a Comment](https://meiert.com/blog/ai-comment/) · 2026-11-25
 - [Generate Sparklines With Sparkle MacSparkline](https://meiert.com/blog/sparklines-with-sparkle-macsparkline/) · 2026-11-22
@@ -19,8 +21,6 @@ Hi, I’m Jens (/jɛns/), and you may know me from [meiert.com](https://meiert.c
 - [CSS Deduplication and File Size: What’s Left After Compression](https://meiert.com/blog/css-deduplication-and-compression/) · 2026-11-11
 - [How to Create, Edit, and Validate AWAGAM Blocklists](https://meiert.com/blog/edit-awagam-blocklists/) · 2026-11-09
 - [How to Switch From HTML Minifier Next 9 to HTML Minifier 5](https://meiert.com/blog/html-minifier-next-to-html-minifier/) · 2026-11-02
-- [How to Upgrade From HTML Minifier 4 to 5](https://meiert.com/blog/html-minifier-4-5/) · 2026-11-02
-- [Whether AI Will Be Catastrophic for Software Development Depends on Maintenance—and a Decision](https://meiert.com/blog/catastrophic-ai/) · 2026-10-28
 <!-- blog end -->
 
 <a href="https://doteki.org"><img src="https://img.shields.io/badge/powered_by-d%C5%8Dteki-0?style=flat-square&labelColor=202b2d&color=5E936C" align="right" alt="Powered by dōteki"></a>
