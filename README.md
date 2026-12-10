@@ -11,6 +11,8 @@ Hi, I’m Jens (/jɛns/), and you may know me from [meiert.com](https://meiert.c
 <!-- blog start -->
 ## From [My Blog](https://meiert.com/)
 
+- [In Principle, There’s No Difference Between Human- and AI-Created Code](https://meiert.com/blog/man-vs-machine/) · 2026-12-08
+- [Image Guard Can Now Compress All Your Main Image Assets, Easily, Near-Losslessly](https://meiert.com/blog/image-guard-extended/) · 2026-12-06
 - [Website Optimization Measures, Part XL](https://meiert.com/blog/optimization-measures-40/) · 2026-12-02
 - [Limited Maintenance in December, in Support of Open-Source Maintainers](https://meiert.com/blog/december/) · 2026-11-30
 - [Could We Vote on Goals?](https://meiert.com/blog/goals/) · 2026-11-28
@@ -19,8 +21,6 @@ Hi, I’m Jens (/jɛns/), and you may know me from [meiert.com](https://meiert.c
 - [Why I Don’t Like (and Don’t Recommend) Website Checklists](https://meiert.com/blog/i-dont-like-website-checklists/) · 2026-11-17
 - [Two Underappreciated Observations About Our Exposure to Other Humans](https://meiert.com/blog/two-people/) · 2026-11-14
 - [CSS Deduplication and File Size: What’s Left After Compression](https://meiert.com/blog/css-deduplication-and-compression/) · 2026-11-11
-- [How to Create, Edit, and Validate AWAGAM Blocklists](https://meiert.com/blog/edit-awagam-blocklists/) · 2026-11-09
-- [How to Switch From HTML Minifier Next 9 to HTML Minifier 5](https://meiert.com/blog/html-minifier-next-to-html-minifier/) · 2026-11-02
 <!-- blog end -->
 
 <a href="https://doteki.org"><img src="https://img.shields.io/badge/powered_by-d%C5%8Dteki-0?style=flat-square&labelColor=202b2d&color=5E936C" align="right" alt="Powered by dōteki"></a>
