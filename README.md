@@ -11,6 +11,7 @@ Hi, I’m Jens (/jɛns/), and you may know me from [meiert.com](https://meiert.c
 <!-- blog start -->
 ## From [My Blog](https://meiert.com/)
 
+- [How to Upgrade From HTML Minifier Terser to HTML Minifier](https://meiert.com/blog/html-minifier-terser-to-html-minifier/) · 2026-12-22
 - [A European](https://meiert.com/blog/a-european/) · 2026-12-19
 - [How I Comment My CSS](https://meiert.com/blog/css-comments/) · 2026-12-14
 - [On Social Media and Tech, a Comment](https://meiert.com/blog/barbarism/) · 2026-12-10
@@ -20,7 +21,6 @@ Hi, I’m Jens (/jɛns/), and you may know me from [meiert.com](https://meiert.c
 - [Limited Maintenance in December, in Support of Open-Source Maintainers](https://meiert.com/blog/december/) · 2026-11-30
 - [Could We Vote on Goals?](https://meiert.com/blog/goals/) · 2026-11-28
 - [AI, a Comment](https://meiert.com/blog/ai-comment/) · 2026-11-25
-- [Generate Sparklines With Sparkle MacSparkline](https://meiert.com/blog/sparklines-with-sparkle-macsparkline/) · 2026-11-22
 <!-- blog end -->
 
 <a href="https://doteki.org"><img src="https://img.shields.io/badge/powered_by-d%C5%8Dteki-0?style=flat-square&labelColor=202b2d&color=5E936C" align="right" alt="Powered by dōteki"></a>
